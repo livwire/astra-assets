@@ -5,14 +5,14 @@
             "name": "Nyx",
             "price": 25000,
             "image": "https://livwire.github.io/astra-assets/companions/nyx.avif",
-            "scale": 1.5
+            "scale": 1.65
         },
         {
             "id": "xochi",
             "name": "Xochi",
             "price": 25000,
             "image": "https://livwire.github.io/astra-assets/companions/xochi.avif",
-            "scale": 1.5,
+            "scale": 1.7,
             "isSupernova": true
         },
         {
@@ -20,7 +20,7 @@
             "name": "Kip",
             "price": 25000,
             "image": "https://livwire.github.io/astra-assets/companions/kip.avif",
-            "scale": 1.5,
+            "scale": 1.65,
             "isSupernova": true
         },
         {
@@ -35,14 +35,14 @@
             "name": "Ellie",
             "price": 25000,
             "image": "https://livwire.github.io/astra-assets/companions/ellie.avif",
-            "scale": 1.5
+            "scale": 1.55
         },
         {
             "id": "Zegasus",
             "name": "Zegasus",
             "price": 25000,
             "image": "https://livwire.github.io/astra-assets/companions/zegasus.avif",
-            "scale": 1.75,
+            "scale": 1.65,
             "isSupernova": true
         },
         {
@@ -50,7 +50,7 @@
             "name": "Penny",
             "price": 25000,
             "image": "https://livwire.github.io/astra-assets/companions/penny.avif",
-            "scale": 1.75,
+            "scale": 1.65,
             "isSeasonal": true,
             "season": "August 2026"
         },
@@ -59,7 +59,7 @@
             "name": "Rusty",
             "price": 25000,
             "image": "https://livwire.github.io/astra-assets/companions/rusty.avif",
-            "scale": 1.75,
+            "scale": 1.65,
             "isSeasonal": true,
             "season": "September 2026"
         },
@@ -68,7 +68,7 @@
             "name": "Batty",
             "price": 25000,
             "image": "https://livwire.github.io/astra-assets/companions/batty.avif",
-            "scale": 1.75,
+            "scale": 1.6,
             "isSeasonal": true,
             "season": "October 2026"
         },
@@ -77,7 +77,7 @@
             "name": "Acorn",
             "price": 25000,
             "image": "https://livwire.github.io/astra-assets/companions/acorn.avif",
-            "scale": 1.75,
+            "scale": 1.6,
             "isSeasonal": true,
             "season": "November 2026"
         },
@@ -86,7 +86,7 @@
             "name": "Noelle",
             "price": 25000,
             "image": "https://livwire.github.io/astra-assets/companions/noelle.avif",
-            "scale": 1.75,
+            "scale": 1.6,
             "isSeasonal": true,
             "season": "December 2026"
         }
@@ -574,7 +574,7 @@
             "name": "Lunar Shield",
             "price": 5000,
             "image": "lunarShield",
-            "desc": "A shimmer of moonlight used to bridge a single missed night.",
+            "desc": "A shimmer of moonlight used to save yesterday's streak.",
             "isPinned": true
         },
         {
@@ -582,7 +582,7 @@
             "name": "Solar Shield",
             "price": 10000,
             "image": "solarShield",
-            "desc": "The sun's warmth, capable of mending rifts within a 3-month window.",
+            "desc": "The sun's warmth, capable of protecting streaks within a 3-month window.",
             "isPinned": true
         }
     ],
