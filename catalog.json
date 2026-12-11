@@ -85,7 +85,7 @@
             "id": "noelle",
             "name": "Noelle",
             "price": 25000,
-            "image": "https://livwire.github.io/astra-assets/companions/noelle.avif",
+            "image": "https://livwire.github.io/astra-assets/companions/noelle-v2.avif",
             "scale": 1.8,
             "isSeasonal": true,
             "season": "December 2026"
