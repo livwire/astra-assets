@@ -95,21 +95,21 @@
             "name": "Bobby",
             "price": 25000,
             "image": "https://livwire.github.io/astra-assets/companions/bobby.avif",
-            "scale": 2.0
+            "scale": 1.8
         },
         {
             "id": "belu",
             "name": "Belu",
             "price": 25000,
             "image": "https://livwire.github.io/astra-assets/companions/belu.avif",
-            "scale": 2.0
+            "scale": 1.9
         },
         {
             "id": "sandy",
             "name": "Sandy",
             "price": 25000,
             "image": "https://livwire.github.io/astra-assets/companions/sandy.avif",
-            "scale": 2.0,
+            "scale": 1.8,
             "isSupernova": true
         },
         {
@@ -117,7 +117,7 @@
             "name": "Sahara",
             "price": 25000,
             "image": "https://livwire.github.io/astra-assets/companions/sahara.avif",
-            "scale": 2.0,
+            "scale": 1.8,
             "isSupernova": true
         },
         {
@@ -125,7 +125,7 @@
             "name": "Hugo",
             "price": 25000,
             "image": "https://livwire.github.io/astra-assets/companions/hugo.avif",
-            "scale": 2.0,
+            "scale": 1.75,
             "isSupernova": true
         }
     ],
