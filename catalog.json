@@ -1,4 +1,6 @@
 {
+    "starterFreeRounds": 10,
+    "adRewardRounds": 10,
     "companions": [
         {
             "id": "nyx",
